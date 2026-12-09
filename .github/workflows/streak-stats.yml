@@ -20,7 +20,7 @@ jobs:
       - name: Generate streak stats
         uses: DenverCoder1/github-readme-streak-stats@main
         with:
-          options: user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&disable_animations=true&hide_current_streak=true&hide_longest_streak=true
+          options: user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&disable_animations=true&hide_current_streak=true&hide_longest_streak=true&card_height=170
           path: profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 

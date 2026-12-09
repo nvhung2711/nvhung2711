@@ -26,7 +26,7 @@
 ###  Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,cs,cpp,html,css&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,c,cpp,cs,rust,html,css&theme=dark" alt="Languages" />
   <br />
   <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,postgres,git,github&theme=dark" alt="Frameworks & Tools" />
 </p>
