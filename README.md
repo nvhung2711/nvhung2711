@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/nvhung2711">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&lines=Harry+Nguyen;Full-stack+Web+Developer;AI+Native+Engineer" alt="Harry Nguyen" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&lines=Harry+Nguyen;AI+Native+Engineer" alt="Harry Nguyen" />
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=nvhung2711&label=Profile%20views&color=7aa2f7&style=flat" alt="Profile views" />
@@ -38,7 +38,7 @@
 <div align="center">
 
 <a href="https://github.com/denvercoder1/github-readme-streak-stats">
-  <img src="./profile/streak.svg" alt="Harry Nguyen's GitHub streak" />
+  <img src="./profile/streak.svg" alt="Harry Nguyen's GitHub contributions" />
 </a>
 
 </div>
